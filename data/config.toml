@@ -1,0 +1,4 @@
+name = "attribution-test"
+formats = ["json", "yaml", "toml", "csv"]
+enabled = true
+retries = 3

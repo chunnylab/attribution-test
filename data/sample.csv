@@ -1,0 +1,5 @@
+id,name,format,size_bytes
+1,sample,json,42
+2,sample,yaml,38
+3,sample,toml,31
+4,sample,csv,80
