@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light dark;
+  --ink: #1f2328;
+  --paper: #ffffff;
+}
+
+body {
+  margin: 2rem;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+li {
+  line-height: 1.6;
+}
